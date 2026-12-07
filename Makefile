@@ -177,11 +177,12 @@ test-SPM-integration:
 test-podspec:
 	sh ./Script/test-podspec.sh
 
-# Builds the AEPEdgeBridge target in Swift 6 language mode. Only that target reads
-# AEPEDGEBRIDGE_SWIFT_VERSION, so dependency pods keep their own language modes.
+# Builds the AEPEdgeBridge target in Swift 6 language mode with warnings as errors. Only that
+# target reads AEPEDGEBRIDGE_SWIFT_VERSION and AEPEDGEBRIDGE_WARNINGS_AS_ERRORS, so dependency
+# pods keep their own language modes and warning settings.
 build-swift6:
-	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPEDGEBRIDGE_SWIFT_VERSION=6.0 ADB_SKIP_LINT=YES
-	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=tvOS Simulator' AEPEDGEBRIDGE_SWIFT_VERSION=6.0 ADB_SKIP_LINT=YES
+	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPEDGEBRIDGE_SWIFT_VERSION=6.0 AEPEDGEBRIDGE_WARNINGS_AS_ERRORS=YES ADB_SKIP_LINT=YES
+	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=tvOS Simulator' AEPEDGEBRIDGE_SWIFT_VERSION=6.0 AEPEDGEBRIDGE_WARNINGS_AS_ERRORS=YES ADB_SKIP_LINT=YES
 
 # Compiles a Swift 6 consumer that registers and uses AEPEdgeBridge from @MainActor code.
 test-swift6-consumer:
