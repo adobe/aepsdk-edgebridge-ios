@@ -1,6 +1,5 @@
 # Adobe Experience Platform Edge Bridge
 
-[![CocoaPods](https://img.shields.io/github/v/release/adobe/aepsdk-edgebridge-ios?label=CocoaPods&logo=apple&logoColor=white&color=orange)](https://cocoapods.org/pods/AEPEdgeBridge)
 [![SPM](https://img.shields.io/github/v/release/adobe/aepsdk-edgebridge-ios?label=SPM&logo=apple&logoColor=white&color=orange)](https://github.com/adobe/aepsdk-edgebridge-ios/releases)
 [![CircleCI](https://img.shields.io/circleci/project/github/adobe/aepsdk-edgebridge-ios/main.svg?label=Build&logo=circleci)](https://circleci.com/gh/adobe/workflows/aepsdk-edgebridge-ios)
 [![Code Coverage](https://img.shields.io/codecov/c/github/adobe/aepsdk-edgebridge-ios/main.svg?label=Coverage&logo=codecov)](https://codecov.io/gh/adobe/aepsdk-edgebridge-ios/branch/main)
@@ -16,30 +15,8 @@ The AEP Edge Bridge mobile extension enables forwarding of Analytics track event
 ## Add Edge Bridge extension to an application
 
 ### Install extension
-These are currently the supported installation options:
 
-#### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-use_frameworks!
-
-# for app development, include the following pod
-target 'YOUR_TARGET_NAME' do
-  pod 'AEPCore'
-  pod 'AEPEdge'
-	pod 'AEPEdgeBridge'
-	pod 'AEPEdgeIdentity'
-end
-```
-
-Replace `YOUR_TARGET_NAME` and then, in the `Podfile` directory, type:
-
-```ruby
-$ pod install
-```
-
-#### [Swift Package Manager](https://github.com/apple/swift-package-manager)
+AEPEdgeBridge is available through [Swift Package Manager](https://github.com/apple/swift-package-manager).
 
 To add the AEPEdgeBridge Package to your application, from the Xcode menu select:
 
@@ -127,17 +104,13 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 The first time you clone or download the project, you should run the following from the root directory to setup the environment:
 
 ~~~
-make pod-install
+make setup-deps
 ~~~
 
-Subsequently, you can make sure your environment is updated by running the following:
+This downloads the pinned [AEPCore](https://github.com/adobe/aepsdk-core-ios) release XCFrameworks that the framework project compiles and links against.
 
-~~~
-make pod-update
-~~~
-
-#### Open the Xcode workspace
-Open the workspace in Xcode by running the following command from the root directory of the repository:
+#### Open the Xcode project
+Open the project in Xcode by running the following command from the root directory of the repository:
 
 ~~~
 make open
@@ -150,6 +123,9 @@ You can run all the test suites from command line:
 ~~~
 make test
 ~~~
+
+> **Note**
+> The `Gemfile` stub and the no-op `ci-pod-install` / `test-podspec` make targets are kept until aepsdk-commons is fixed.
 
 ## Documentation
 Find further documentation in the [Documentation](./Documentation/) folder.

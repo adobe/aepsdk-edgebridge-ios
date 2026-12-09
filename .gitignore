@@ -99,4 +99,10 @@ Pods/
 .bundle/
 vendor/
 
+## SPM (root Package.resolved is regenerated; per-project resolved files are committed)
+/Package.resolved
+
+## Release dependency XCFrameworks downloaded by `make setup-deps`
+.deps/
+
 .vscode

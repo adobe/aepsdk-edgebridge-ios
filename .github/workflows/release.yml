@@ -40,6 +40,6 @@ jobs:
     with:
       tag: ${{ github.event.inputs.tag }}
       create-github-release: ${{ github.event.inputs.create-github-release == 'true' && 'AEPEdgeBridge' || '' }}
-      pod-publish-extensions: ${{ github.event.inputs.pod-publish-extensions == 'true' && 'AEPEdgeBridge' || '' }}
-      version-validation-paths: AEPEdgeBridge.podspec, AEPEdgeBridge.xcodeproj/project.pbxproj, Sources/EdgeBridgeConstants.swift
+      pod-publish-extensions: ''
+      version-validation-paths: AEPEdgeBridge.xcodeproj/project.pbxproj, Sources/EdgeBridgeConstants.swift
     secrets: inherit

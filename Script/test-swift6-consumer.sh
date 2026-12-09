@@ -35,7 +35,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(name: \"AEPCore\", url: \"https://github.com/adobe/aepsdk-core-ios.git\", .branch(\"main\")),
+        .package(name: \"AEPCore\", url: \"https://github.com/adobe/aepsdk-core-ios.git\", .upToNextMajor(from: \"5.0.0\")),
         .package(name: \"AEPEdgeBridge\", path: \"../\")
     ],
     targets: [
