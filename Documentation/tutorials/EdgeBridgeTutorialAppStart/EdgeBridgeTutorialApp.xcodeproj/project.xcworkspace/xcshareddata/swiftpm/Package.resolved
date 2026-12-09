@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-analytics-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "36f40667499d177af567d659ea75bbbfabc7bd42"
+        "revision" : "69835581e2f1351d39f6f5d25030857b1f79354d",
+        "version" : "5.0.2"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-assurance-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "f6459ae3e7e39f211ef1163d05d94e2bd97782fc"
+        "revision" : "b8f0cc1aacc64b5ff7ec86460c5df7405b446044",
+        "version" : "5.0.3"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-core-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "40a25aec18cacaa95b5d34a35ec5318feb926871"
+        "revision" : "5b81c6cb5a0c3c3894f99265a8653772d0cca175",
+        "version" : "5.13.0"
       }
     },
     {
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-edge-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "4817d95ada9617afa7d1957c6da5956be2a6a607"
+        "revision" : "5ad516ee4fbc23cc84f62208db2fd16e6bfdbd0c",
+        "version" : "5.3.0"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-edgeconsent-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "abe461c099044d7d295ca1423ac94d2feea49368"
+        "revision" : "92d246684e6d216c1e21b0a219a41c0d4c19e0a6",
+        "version" : "5.0.2"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adobe/aepsdk-edgeidentity-ios.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "25fab07d344981afc768b99a550c63ed032ae3ad"
+        "revision" : "d97f33c79a8bc5087c1b660ab4166115a6ed9c19",
+        "version" : "5.2.0"
       }
     },
     {

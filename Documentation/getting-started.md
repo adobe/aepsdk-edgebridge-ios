@@ -21,30 +21,8 @@ The Adobe Experience Platform Edge Bridge extension requires the Adobe Experienc
 > The AEP Edge Bridge extension does not have a corresponding extension in the Data Collection UI. No changes to a Data Collection mobile property are required to use the AEP Edge Bridge extension.
 
 ### Install extension
-These are currently the supported installation options:
 
-#### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-use_frameworks!
-
-# for app development, include the following pod
-target 'YOUR_TARGET_NAME' do
-  pod 'AEPCore'
-  pod 'AEPEdge'
-  pod 'AEPEdgeBridge'
-  pod 'AEPEdgeIdentity'
-end
-```
-
-Replace `YOUR_TARGET_NAME` and then, in the `Podfile` directory, type:
-
-```ruby
-$ pod install
-```
-
-#### [Swift Package Manager](https://github.com/apple/swift-package-manager)
+AEPEdgeBridge is available through [Swift Package Manager](https://github.com/apple/swift-package-manager).
 
 To add the AEPEdgeBridge Package to your application, from the Xcode menu select:
 

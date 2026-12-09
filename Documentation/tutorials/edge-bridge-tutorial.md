@@ -169,7 +169,7 @@ The [`collectPII`](https://developer.adobe.com/client-sdks/home/base/mobile-core
 3. In the window that opens, select **Download ZIP**; by default, it should download to your **Downloads** folder.
 4. Unzip the archived file by opening it.
 5. Navigate to the unarchived folder, then navigate to **Documentation** -> **Tutorials** -> **EdgeBridgeTutorialAppStart**.
-6. Open the file **EdgeBridgeTutorialApp.xcworkspace**; this should automatically open the Xcode IDE.
+6. Open the file **EdgeBridgeTutorialApp.xcodeproj**; this should automatically open the Xcode IDE.
 
 ### 2. Install Edge Bridge using dependency manager (Swift Package Manager)
 The next task is to update the necessary dependencies to enable the Edge Bridge extension to function.
@@ -186,14 +186,6 @@ The next task is to update the necessary dependencies to enable the Edge Bridge 
   - Under **PROJECT**, select **EdgeBridgeTutorialApp**.
   - Select **Package Dependencies**.
   - Select **AEPAnalytics** and then the minus (**-**) button under the table, then select **Remove**.
-
-<details>
-  <summary> Using CocoaPods instead? </summary><p>
-
-**CocoaPods**
-This tutorial assumes a project using Swift Package Manager (SPM) for package dependency management. However, if you are following along with a project that uses **CocoaPods**, refer to the [README for instructions on how to add the Edge Bridge extension](../../README.md#cocoapods).
-
-</p></details>
 
 ### 3. Update tutorial app to enable Edge Bridge functionality
 #### Add the Edge Bridge extension <!-- omit in toc -->
